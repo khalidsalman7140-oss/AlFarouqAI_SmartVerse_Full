@@ -1,0 +1,1209 @@
+{
+  "source_modules": {
+    "__init__.py": {},
+    "__main__.py": {},
+    "agents.py": {
+      "Ref": {
+        "line": 14,
+        "methods": []
+      },
+      "Step": {
+        "line": 20,
+        "methods": []
+      },
+      "references": {
+        "line": 28
+      },
+      "resolve": {
+        "line": 38
+      },
+      "AgentTeam": {
+        "line": 57,
+        "methods": [
+          "__init__",
+          "plan",
+          "run"
+        ]
+      }
+    },
+    "api.py": {
+      "create_app": {
+        "line": 10
+      },
+      "schema": {
+        "line": 39
+      }
+    },
+    "arabic.py": {
+      "normalize": {
+        "line": 14
+      },
+      "process": {
+        "line": 21
+      },
+      "TextModel": {
+        "line": 32,
+        "methods": [
+          "predict"
+        ]
+      },
+      "train_text": {
+        "line": 40
+      },
+      "train_report": {
+        "line": 65
+      },
+      "topics": {
+        "line": 67
+      },
+      "similarity": {
+        "line": 79
+      }
+    },
+    "automation.py": {
+      "Scheduler": {
+        "line": 9,
+        "methods": [
+          "__init__",
+          "add",
+          "tick",
+          "jobs",
+          "cancel",
+          "close"
+        ]
+      },
+      "LLMAgent": {
+        "line": 39,
+        "methods": [
+          "__init__",
+          "run"
+        ]
+      }
+    },
+    "business.py": {
+      "infer_column": {
+        "line": 10
+      },
+      "sales_forecast": {
+        "line": 19
+      },
+      "clean": {
+        "line": 61
+      },
+      "redact": {
+        "line": 69
+      },
+      "reconcile": {
+        "line": 77
+      }
+    },
+    "cli.py": {
+      "main": {
+        "line": 12
+      }
+    },
+    "client.py": {
+      "default_registry": {
+        "line": 8
+      },
+      "Client": {
+        "line": 34,
+        "methods": [
+          "__init__",
+          "capabilities",
+          "run",
+          "ar",
+          "sales",
+          "inspect",
+          "file",
+          "text_train",
+          "train",
+          "deep_train",
+          "prepare",
+          "plan",
+          "__call__"
+        ]
+      },
+      "AI": {
+        "line": 161
+      }
+    },
+    "core.py": {
+      "AlFarouqError": {
+        "line": 20,
+        "methods": []
+      },
+      "ValidationError": {
+        "line": 23,
+        "methods": []
+      },
+      "MissingDependency": {
+        "line": 26,
+        "methods": []
+      },
+      "ConsentRequired": {
+        "line": 29,
+        "methods": []
+      },
+      "UnsupportedTask": {
+        "line": 32,
+        "methods": []
+      },
+      "require": {
+        "line": 36
+      },
+      "Config": {
+        "line": 47,
+        "methods": [
+          "__post_init__",
+          "load",
+          "save"
+        ]
+      },
+      "atomic_write": {
+        "line": 87
+      },
+      "input_file": {
+        "line": 106
+      },
+      "fingerprint": {
+        "line": 115
+      },
+      "clean_json": {
+        "line": 123
+      },
+      "Result": {
+        "line": 140,
+        "methods": [
+          "to_dict",
+          "export"
+        ]
+      },
+      "Capability": {
+        "line": 191,
+        "methods": []
+      },
+      "Registry": {
+        "line": 200,
+        "methods": [
+          "__init__",
+          "register",
+          "get",
+          "list",
+          "load_plugins"
+        ]
+      },
+      "timed_result": {
+        "line": 228
+      }
+    },
+    "coursework.py": {
+      "search": {
+        "line": 6
+      }
+    },
+    "dependencies.py": {
+      "doctor": {
+        "line": 36
+      },
+      "installation_plan": {
+        "line": 50
+      },
+      "install_extra": {
+        "line": 58
+      }
+    },
+    "developer.py": {
+      "database_profile": {
+        "line": 11
+      },
+      "tests_generate": {
+        "line": 31
+      }
+    },
+    "documents.py": {
+      "document_read": {
+        "line": 14
+      },
+      "KnowledgeBase": {
+        "line": 71,
+        "methods": [
+          "__init__",
+          "add",
+          "search",
+          "save",
+          "load"
+        ]
+      },
+      "SemanticIndex": {
+        "line": 140,
+        "methods": [
+          "__init__",
+          "add",
+          "search"
+        ]
+      }
+    },
+    "engines.py": {
+      "onnx_predict": {
+        "line": 12
+      },
+      "tensorflow_predict": {
+        "line": 32
+      },
+      "compatible_chat": {
+        "line": 49
+      }
+    },
+    "extensions.py": {
+      "rag_index": {
+        "line": 7
+      },
+      "rag_search": {
+        "line": 14
+      },
+      "rag_answer": {
+        "line": 19
+      },
+      "llm_agent": {
+        "line": 23
+      },
+      "tick": {
+        "line": 28
+      },
+      "register_extensions": {
+        "line": 36
+      }
+    },
+    "generative.py": {
+      "_validate": {
+        "line": 11
+      },
+      "image_generate": {
+        "line": 20
+      },
+      "video_generate": {
+        "line": 32
+      }
+    },
+    "industrial_io.py": {
+      "modbus_read": {
+        "line": 5
+      }
+    },
+    "industry.py": {
+      "sensors": {
+        "line": 10
+      },
+      "control": {
+        "line": 27
+      },
+      "production": {
+        "line": 38
+      },
+      "maintenance": {
+        "line": 55
+      },
+      "defects": {
+        "line": 63
+      }
+    },
+    "integrations.py": {
+      "_network": {
+        "line": 13
+      },
+      "mqtt_publish": {
+        "line": 20
+      },
+      "mqtt_read": {
+        "line": 37
+      },
+      "serial_exchange": {
+        "line": 54
+      },
+      "code_test": {
+        "line": 65
+      }
+    },
+    "language.py": {
+      "LocalLanguageModel": {
+        "line": 9,
+        "methods": [
+          "__init__",
+          "close",
+          "__enter__",
+          "__exit__",
+          "generate",
+          "rank"
+        ]
+      },
+      "generate": {
+        "line": 66
+      },
+      "classify": {
+        "line": 71
+      },
+      "code_generate": {
+        "line": 76
+      },
+      "code_repair": {
+        "line": 82
+      },
+      "summarize_document": {
+        "line": 88
+      }
+    },
+    "learning.py": {
+      "_network": {
+        "line": 9
+      },
+      "NeuralModel": {
+        "line": 15,
+        "methods": [
+          "__init__",
+          "predict",
+          "save",
+          "load"
+        ]
+      },
+      "train_neural": {
+        "line": 44
+      },
+      "neural_report": {
+        "line": 79
+      },
+      "forecast": {
+        "line": 83
+      },
+      "recommend": {
+        "line": 93
+      },
+      "anomalies": {
+        "line": 111
+      }
+    },
+    "local.py": {
+      "tokens": {
+        "line": 14
+      },
+      "text_analyze": {
+        "line": 18
+      },
+      "read_csv": {
+        "line": 30
+      },
+      "finite_number": {
+        "line": 48
+      },
+      "data_profile": {
+        "line": 56
+      },
+      "sensor_analyze": {
+        "line": 71
+      },
+      "SourceVisitor": {
+        "line": 85,
+        "methods": [
+          "__init__",
+          "add",
+          "visit_Import",
+          "visit_ImportFrom",
+          "visit_FunctionDef",
+          "visit_ClassDef",
+          "visit_Call",
+          "visit_ExceptHandler",
+          "visit_Assign"
+        ]
+      },
+      "code_analyze": {
+        "line": 143
+      },
+      "security_logs": {
+        "line": 181
+      }
+    },
+    "media.py": {
+      "image_analyze": {
+        "line": 9
+      },
+      "video_motion": {
+        "line": 30
+      },
+      "audio_info": {
+        "line": 69
+      },
+      "transcribe": {
+        "line": 80
+      },
+      "objects_detect": {
+        "line": 94
+      }
+    },
+    "ml.py": {
+      "TrainedModel": {
+        "line": 12,
+        "methods": [
+          "predict",
+          "save"
+        ]
+      },
+      "train": {
+        "line": 47
+      },
+      "train_report": {
+        "line": 115
+      }
+    },
+    "models.py": {
+      "cache_root": {
+        "line": 19
+      },
+      "inventory": {
+        "line": 22
+      },
+      "_hash": {
+        "line": 25
+      },
+      "prepare": {
+        "line": 31
+      }
+    },
+    "providers.py": {
+      "NoRedirect": {
+        "line": 12,
+        "methods": [
+          "redirect_request"
+        ]
+      },
+      "ollama_request": {
+        "line": 17
+      },
+      "chat": {
+        "line": 49
+      }
+    },
+    "resources.py": {
+      "environment": {
+        "line": 8
+      },
+      "model_plan": {
+        "line": 29
+      }
+    },
+    "retrieval.py": {
+      "VectorStore": {
+        "line": 10,
+        "methods": [
+          "__init__",
+          "_encoder",
+          "add",
+          "search",
+          "answer",
+          "close",
+          "__enter__",
+          "__exit__"
+        ]
+      },
+      "semantic_search": {
+        "line": 86
+      }
+    },
+    "services.py": {
+      "document_insights": {
+        "line": 8
+      },
+      "document_search": {
+        "line": 15
+      },
+      "group_data": {
+        "line": 20
+      },
+      "register_services": {
+        "line": 41
+      },
+      "api_schema": {
+        "line": 71
+      }
+    },
+    "shortcut.py": {
+      "Model": {
+        "line": 7,
+        "methods": [
+          "__init__",
+          "__call__",
+          "close",
+          "__enter__",
+          "__exit__"
+        ]
+      },
+      "model_call": {
+        "line": 43
+      }
+    },
+    "speech.py": {
+      "recognize": {
+        "line": 12
+      },
+      "synthesize": {
+        "line": 20
+      }
+    },
+    "vision.py": {
+      "VisionEngine": {
+        "line": 13,
+        "methods": [
+          "__init__",
+          "image",
+          "detect"
+        ]
+      },
+      "detect": {
+        "line": 43
+      },
+      "classify": {
+        "line": 50
+      },
+      "segment": {
+        "line": 59
+      },
+      "ocr": {
+        "line": 76
+      },
+      "CentroidTracker": {
+        "line": 92,
+        "methods": [
+          "__init__",
+          "update"
+        ]
+      },
+      "track": {
+        "line": 111
+      }
+    }
+  },
+  "registered": [
+    {
+      "name": "text.analyze",
+      "description": "Extractive Arabic/English text statistics and summary",
+      "required": [
+        "text"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "data.profile",
+      "description": "Profile a UTF-8 CSV with missing values and numeric statistics",
+      "required": [
+        "data"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "ml.train",
+      "description": "Train/test a RandomForest with explicit target/problem",
+      "required": [
+        "data",
+        "target",
+        "problem"
+      ],
+      "extra": "ml",
+      "status": "implemented"
+    },
+    {
+      "name": "image.analyze",
+      "description": "Local image statistics and frontal face detection",
+      "required": [
+        "image"
+      ],
+      "extra": "vision",
+      "status": "implemented"
+    },
+    {
+      "name": "image.objects",
+      "description": "General object detection using reviewed local model weights",
+      "required": [
+        "image",
+        "model_path"
+      ],
+      "extra": "objects",
+      "status": "implemented"
+    },
+    {
+      "name": "video.motion",
+      "description": "Bounded frame-difference motion regions",
+      "required": [
+        "video"
+      ],
+      "extra": "vision",
+      "status": "implemented"
+    },
+    {
+      "name": "audio.info",
+      "description": "PCM WAV metadata",
+      "required": [
+        "audio"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "speech.transcribe",
+      "description": "Whisper transcription with an explicit local model",
+      "required": [
+        "audio"
+      ],
+      "extra": "speech",
+      "status": "implemented"
+    },
+    {
+      "name": "document.read",
+      "description": "Extract text from TXT/PDF/DOCX/XLSX",
+      "required": [
+        "document"
+      ],
+      "extra": "documents",
+      "status": "implemented"
+    },
+    {
+      "name": "code.analyze",
+      "description": "Non-executing Python AST and project review",
+      "required": [],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "security.logs",
+      "description": "Defensive authentication log analysis",
+      "required": [
+        "path"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "iot.analyze",
+      "description": "Offline sensor time-series z-score anomaly flags",
+      "required": [
+        "data",
+        "column"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "llm.chat",
+      "description": "Opt-in Ollama text and supported vision chat",
+      "required": [
+        "prompt"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "local.generate",
+      "description": "Generate text with a local trained causal language model",
+      "required": [
+        "prompt"
+      ],
+      "extra": "local",
+      "status": "implemented"
+    },
+    {
+      "name": "nlp.classify",
+      "description": "Classify supplied text by model likelihood of candidate labels",
+      "required": [
+        "text",
+        "labels"
+      ],
+      "extra": "local",
+      "status": "implemented"
+    },
+    {
+      "name": "code.generate",
+      "description": "Generate untrusted Python code suggestions with a local LLM",
+      "required": [
+        "prompt"
+      ],
+      "extra": "local",
+      "status": "implemented"
+    },
+    {
+      "name": "code.repair",
+      "description": "Suggest a code repair from supplied code and error",
+      "required": [
+        "code",
+        "error"
+      ],
+      "extra": "local",
+      "status": "implemented"
+    },
+    {
+      "name": "code.test",
+      "description": "Run trusted unittest files with explicit OS-execution consent",
+      "required": [
+        "path"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "document.summarize",
+      "description": "Summarize extracted document text with a local trained LLM",
+      "required": [
+        "document"
+      ],
+      "extra": "local",
+      "status": "implemented"
+    },
+    {
+      "name": "vision.detect",
+      "description": "Detect COCO objects with pretrained TorchVision SSDlite",
+      "required": [
+        "image"
+      ],
+      "extra": "torchvision",
+      "status": "implemented"
+    },
+    {
+      "name": "vision.classify",
+      "description": "Classify images with pretrained MobileNet V3",
+      "required": [
+        "image"
+      ],
+      "extra": "torchvision",
+      "status": "implemented"
+    },
+    {
+      "name": "vision.segment",
+      "description": "Export a semantic class mask with pretrained LRASPP",
+      "required": [
+        "image",
+        "output"
+      ],
+      "extra": "torchvision",
+      "status": "implemented"
+    },
+    {
+      "name": "vision.ocr",
+      "description": "Recognize printed text with installed Tesseract language models",
+      "required": [
+        "image"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "video.track",
+      "description": "Detect objects and associate temporary track IDs across video",
+      "required": [
+        "video"
+      ],
+      "extra": "torchvision",
+      "status": "implemented"
+    },
+    {
+      "name": "speech.recognize",
+      "description": "Transcribe speech with local CTranslate2 Whisper weights",
+      "required": [
+        "audio"
+      ],
+      "extra": "speech",
+      "status": "implemented"
+    },
+    {
+      "name": "speech.synthesize",
+      "description": "Synthesize an audible WAV using external espeak-ng",
+      "required": [
+        "text",
+        "output"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "deep.train",
+      "description": "Train and evaluate a real multilayer PyTorch network",
+      "required": [
+        "data",
+        "target",
+        "problem"
+      ],
+      "extra": "deep",
+      "status": "implemented"
+    },
+    {
+      "name": "data.forecast",
+      "description": "Fit a linear time trend with chronological validation",
+      "required": [
+        "data",
+        "column"
+      ],
+      "extra": "ml",
+      "status": "implemented"
+    },
+    {
+      "name": "data.recommend",
+      "description": "Recommend unseen items using collaborative cosine similarity",
+      "required": [
+        "data",
+        "user",
+        "user_column",
+        "item_column",
+        "rating_column"
+      ],
+      "extra": "ml",
+      "status": "implemented"
+    },
+    {
+      "name": "security.anomalies",
+      "description": "Detect multivariate anomalies with IsolationForest",
+      "required": [
+        "data",
+        "columns"
+      ],
+      "extra": "ml",
+      "status": "implemented"
+    },
+    {
+      "name": "rag.index",
+      "description": "Extract a document and persist multilingual semantic embeddings",
+      "required": [
+        "document",
+        "store"
+      ],
+      "extra": "vector",
+      "status": "implemented"
+    },
+    {
+      "name": "rag.search.semantic",
+      "description": "Search persisted semantic vectors with FAISS and source offsets",
+      "required": [
+        "query",
+        "store"
+      ],
+      "extra": "vector",
+      "status": "implemented"
+    },
+    {
+      "name": "rag.answer",
+      "description": "Generate a source-returning answer from semantic retrieval",
+      "required": [
+        "question",
+        "store"
+      ],
+      "extra": "vector",
+      "status": "implemented"
+    },
+    {
+      "name": "agents.llm",
+      "description": "Use a local LLM to rank allowed tools and review actual results",
+      "required": [
+        "goal",
+        "inputs_by_task"
+      ],
+      "extra": "local",
+      "status": "implemented"
+    },
+    {
+      "name": "automation.tick",
+      "description": "Run due persisted local jobs once when the caller ticks",
+      "required": [
+        "store"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "iot.mqtt.publish",
+      "description": "Publish an explicitly approved MQTT message and await broker ACK",
+      "required": [
+        "host",
+        "topic",
+        "message"
+      ],
+      "extra": "iot",
+      "status": "implemented"
+    },
+    {
+      "name": "iot.mqtt.read",
+      "description": "Read real MQTT messages from an explicitly configured broker",
+      "required": [
+        "host",
+        "topic"
+      ],
+      "extra": "iot",
+      "status": "implemented"
+    },
+    {
+      "name": "robotics.serial",
+      "description": "Exchange bounded data on a caller-approved local serial port",
+      "required": [
+        "port"
+      ],
+      "extra": "iot",
+      "status": "implemented"
+    },
+    {
+      "name": "image.generate",
+      "description": "Experimental local Stable Diffusion integration",
+      "required": [
+        "prompt",
+        "model_path",
+        "output"
+      ],
+      "extra": "diffusion",
+      "status": "adapter-not-runtime-tested"
+    },
+    {
+      "name": "video.generate",
+      "description": "Experimental local CogVideoX integration",
+      "required": [
+        "prompt",
+        "model_path",
+        "output"
+      ],
+      "extra": "diffusion",
+      "status": "adapter-not-runtime-tested"
+    },
+    {
+      "name": "arabic.process",
+      "description": "Normalize, tokenize and optionally stem Arabic text",
+      "required": [
+        "text"
+      ],
+      "extra": "nlp",
+      "status": "implemented"
+    },
+    {
+      "name": "nlp.train",
+      "description": "Train and evaluate a labeled Arabic/multilingual text classifier",
+      "required": [
+        "data",
+        "text_column",
+        "target"
+      ],
+      "extra": "ml",
+      "status": "implemented"
+    },
+    {
+      "name": "nlp.topics",
+      "description": "Discover exploratory corpus topics using LDA",
+      "required": [
+        "data",
+        "text_column"
+      ],
+      "extra": "ml",
+      "status": "implemented"
+    },
+    {
+      "name": "nlp.similarity",
+      "description": "Rank text passages by lexical character TF-IDF similarity",
+      "required": [
+        "texts",
+        "query"
+      ],
+      "extra": "ml",
+      "status": "implemented"
+    },
+    {
+      "name": "sales.forecast",
+      "description": "Aggregate calendar months and forecast sales using temporal baselines",
+      "required": [
+        "data"
+      ],
+      "extra": "ml",
+      "status": "implemented"
+    },
+    {
+      "name": "data.clean",
+      "description": "Trim fields and remove exact duplicate CSV rows for review",
+      "required": [
+        "data"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "data.group",
+      "description": "Aggregate operational records by an explicit grouping column",
+      "required": [
+        "data",
+        "group_column"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "privacy.redact",
+      "description": "Mask email/phone patterns without pretending full anonymization",
+      "required": [
+        "text"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "finance.reconcile",
+      "description": "Reconcile two keyed ledgers using exact decimal amounts",
+      "required": [
+        "left",
+        "right",
+        "key",
+        "amount_column"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "industry.sensors",
+      "description": "Extract vibration/sensor statistics and explicitly sampled spectra",
+      "required": [
+        "data",
+        "columns"
+      ],
+      "extra": "ml",
+      "status": "implemented"
+    },
+    {
+      "name": "industry.control",
+      "description": "Screen measurements against separate baseline control limits",
+      "required": [
+        "data",
+        "column",
+        "baseline"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "industry.production",
+      "description": "Compute production yield, rejects and optional hourly throughput",
+      "required": [
+        "data",
+        "total_column",
+        "good_column"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "industry.maintenance",
+      "description": "Evaluate a supervised maintenance-label classifier on historical data",
+      "required": [
+        "data",
+        "target"
+      ],
+      "extra": "ml",
+      "status": "implemented"
+    },
+    {
+      "name": "industry.defects",
+      "description": "Locate aligned-reference image differences for quality screening",
+      "required": [
+        "image",
+        "reference"
+      ],
+      "extra": "vision",
+      "status": "implemented"
+    },
+    {
+      "name": "database.profile",
+      "description": "Read SQLite schema and row counts without modifying the database",
+      "required": [
+        "database"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "code.tests.generate",
+      "description": "Generate untrusted unittest suggestions with syntax diagnostics",
+      "required": [
+        "code"
+      ],
+      "extra": "local",
+      "status": "implemented"
+    },
+    {
+      "name": "api.schema",
+      "description": "Build the authenticated text API OpenAPI schema",
+      "required": [],
+      "extra": "api",
+      "status": "implemented"
+    },
+    {
+      "name": "onnx.predict",
+      "description": "Run reviewed local ONNX tensors with the CPU runtime",
+      "required": [
+        "model_path",
+        "inputs"
+      ],
+      "extra": "onnx",
+      "status": "implemented"
+    },
+    {
+      "name": "tensorflow.predict",
+      "description": "Run a reviewed local single-output Keras model",
+      "required": [
+        "model_path",
+        "inputs"
+      ],
+      "extra": "tensorflow",
+      "status": "implemented"
+    },
+    {
+      "name": "llm.compatible",
+      "description": "Call an explicitly approved OpenAI-compatible optional inference endpoint",
+      "required": [
+        "prompt",
+        "endpoint",
+        "model"
+      ],
+      "extra": null,
+      "status": "implemented"
+    },
+    {
+      "name": "iot.modbus.read",
+      "description": "Read bounded holding registers from an approved local gateway",
+      "required": [
+        "host",
+        "address",
+        "count"
+      ],
+      "extra": "industrial",
+      "status": "implemented"
+    },
+    {
+      "name": "document.insights",
+      "description": "Extract text, keywords, dates and an extractive summary from a file",
+      "required": [
+        "document"
+      ],
+      "extra": "documents",
+      "status": "implemented"
+    },
+    {
+      "name": "document.search",
+      "description": "Search document passages lexically with source references",
+      "required": [
+        "document",
+        "query"
+      ],
+      "extra": "documents",
+      "status": "implemented"
+    },
+    {
+      "name": "ai.search",
+      "description": "Solve a bounded unit-cost grid shortest path with A-star",
+      "required": [
+        "grid",
+        "start",
+        "goal"
+      ],
+      "extra": null,
+      "status": "implemented"
+    }
+  ]
+}

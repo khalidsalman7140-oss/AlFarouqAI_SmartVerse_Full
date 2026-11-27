@@ -1,0 +1,13 @@
+{
+  "type": "software_simulation_loopback",
+  "parallel_clients": 20,
+  "requests": 300,
+  "accepted": 300,
+  "unaccepted": 0,
+  "duration_s": 1.491,
+  "samples_per_s": 201.2,
+  "rtt_p50_ms": 90.0,
+  "rtt_p95_ms": 146.1,
+  "peak_rss_kib": 102708,
+  "at_end_online": 20
+}

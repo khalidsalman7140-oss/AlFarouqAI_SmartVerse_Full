@@ -1,0 +1,10 @@
+INFO:     Started server process [5867]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:38817 (Press CTRL+C to quit)
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5867]
+dashboard_from_browser_geo_change_ms=2883.9
+PASS: landing, QR rendering, join, approval, geolocation, dashboard update, offline/recovery, storage view, analytics fallback, revoke. Chromium simulation, no physical phone.
